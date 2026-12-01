@@ -1307,5 +1307,12 @@
     "prev_sha": "dcb88062923b1e0664d1a7f7821b7b8c462a423fbe00518bc52c3c58d4909bae",
     "raw_tree_sha": "71d2b891e6d411c02108c4111e4fc0fbcb95c5bb763ddce8db8be6b3b0b41ffd",
     "state_tree_sha": "0c76666ae55500499699fac8fc4578d1e64d6bede27ae46d3fb935df280566b3"
+  },
+  "2026-12-01": {
+    "committed_utc": "2026-12-01T09:30:12Z",
+    "prev_date": "2026-11-30",
+    "prev_sha": "0c76666ae55500499699fac8fc4578d1e64d6bede27ae46d3fb935df280566b3",
+    "raw_tree_sha": "9a1185ebaf66c2ffae6047adf1e2f356b33fd29977c72db3b67c1b976021c9d4",
+    "state_tree_sha": "28090bad1ea72c0f56f85faa27566a77e91f12a2641acf2699489f62e81092cd"
   }
 }
