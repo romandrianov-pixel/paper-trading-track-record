@@ -193,3 +193,4 @@ Mapping from track-record date → paper_runner git SHA. Used by `verify.py` to 
 | 2026-11-30 | `10d34c7-dirty` |
 | 2026-12-01 | `10d34c7-dirty` |
 | 2026-12-02 | `10d34c7-dirty` |
+| 2026-12-03 | `10d34c7-dirty` |
