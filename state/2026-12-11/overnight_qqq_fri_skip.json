@@ -1,15 +1,10 @@
 {
   "strategy": "overnight_qqq_fri_skip",
   "init_capital": 100000.0,
-  "cash": -0.019969601465389075,
-  "positions": {
-    "QQQ": {
-      "qty": 121.3084817541152,
-      "avg_cost": 658.1500244140625
-    }
-  },
-  "last_run": "2026-12-10T21:00:00",
-  "pnl_cum": -23260.277373581033,
+  "cash": 77667.70178859912,
+  "positions": {},
+  "last_run": "2026-12-11T21:00:00",
+  "pnl_cum": -22332.298211400877,
   "pnl_history": [
     {
       "date": "2026-04-22",
@@ -909,6 +904,13 @@
       "frequency": "daily",
       "pnl_day": -2558.399137990433,
       "eod_value": 76739.72262641897
+    },
+    {
+      "date": "2026-12-11",
+      "timestamp": "2026-12-11T21:00:00",
+      "frequency": "daily",
+      "pnl_day": 927.979162180156,
+      "eod_value": 77667.70178859912
     }
   ],
   "strategy_meta": {}
