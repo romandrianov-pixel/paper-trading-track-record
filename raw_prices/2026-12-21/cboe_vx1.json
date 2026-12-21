@@ -1,0 +1,60 @@
+{
+  "timestamp_utc": "2026-12-18T20:30:09",
+  "symbol": "VX/F7",
+  "expiry": "01/20/2027",
+  "last_price": 19.7,
+  "settlement": 20.7277,
+  "source": "cboe_html_primary",
+  "source_url": "https://www.cboe.com/tradable_products/vix/vix_futures/",
+  "delay_minutes": 15,
+  "all_contracts": [
+    {
+      "symbol": "VX/F7",
+      "expiry": "01/20/2027",
+      "last": 19.7,
+      "settlement": 20.7277
+    },
+    {
+      "symbol": "VX/G7",
+      "expiry": "02/17/2027",
+      "last": 20.6,
+      "settlement": 21.2989
+    },
+    {
+      "symbol": "VX/H7",
+      "expiry": "03/17/2027",
+      "last": 21.03,
+      "settlement": 21.5986
+    },
+    {
+      "symbol": "VX/J7",
+      "expiry": "04/21/2027",
+      "last": 21.57,
+      "settlement": 22.0955
+    },
+    {
+      "symbol": "VX/K7",
+      "expiry": "05/18/2027",
+      "last": 21.75,
+      "settlement": 22.1538
+    },
+    {
+      "symbol": "VX/M7",
+      "expiry": "06/16/2027",
+      "last": 21.9,
+      "settlement": 22.2502
+    },
+    {
+      "symbol": "VX/N7",
+      "expiry": "07/21/2027",
+      "last": 22.17,
+      "settlement": 22.5374
+    },
+    {
+      "symbol": "VX/Q7",
+      "expiry": "08/18/2027",
+      "last": 22.3,
+      "settlement": 22.5996
+    }
+  ]
+}
